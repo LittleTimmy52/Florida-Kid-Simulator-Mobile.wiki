@@ -15,6 +15,7 @@ Space - Jump
 Perspective button - Cycle POV
 Pause button - Pause
 
+If keyboard available
 Esc - Pause
 F1 - First person
 F2 - Second person
